@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flowbot · Automatización de chat</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💬</text></svg>">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">💬</span><span>Flowbot</span></div>
+    <nav id="nav">
+      <a data-view="dashboard">📊 <span>Panel</span></a>
+      <a data-view="flows">🧩 <span>Flujos</span></a>
+      <a data-view="triggers">⚡ <span>Disparadores</span></a>
+      <a data-view="inbox">📥 <span>Bandeja</span> <b class="badge" id="unreadBadge"></b></a>
+      <a data-view="contacts">👥 <span>Contactos</span></a>
+      <a data-view="broadcast">📣 <span>Difusión</span></a>
+      <a data-view="simulator">📱 <span>Simulador</span></a>
+      <a data-view="settings">⚙️ <span>Ajustes</span></a>
+    </nav>
+  </aside>
+  <main id="view"></main>
+  <div id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
